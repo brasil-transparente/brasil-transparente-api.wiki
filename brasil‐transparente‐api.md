@@ -100,7 +100,7 @@ Retorna o **Resumo dos Gastos**, utilizado na página inicial do site.
 public Double getGastoTotal()
 ```
 Retorna a **soma de todos os gastos executados**, considerando todos os poderes.  
-> Este dado aparece em **duas páginas** do site.
+> Este dado aparece nas duas principais páginas do site.
 
 ---
 
