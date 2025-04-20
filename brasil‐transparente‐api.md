@@ -1,6 +1,5 @@
-# Wiki — brasil-transparente-api
+# Bem-vindo à Wiki do módulo **brasil-transparente-api**
 
-Bem-vindo à Wiki do módulo **brasil-transparente-api**.  
 Este módulo é responsável por **receber requisições da interface**, **consultar dados no banco de dados** e **retornar respostas para a interface**.  
 > ❗ Importante: Este módulo é **exclusivamente de leitura**, sem operações de escrita.
 
